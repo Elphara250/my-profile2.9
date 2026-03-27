@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Lato:wght@300;400&display=swap");
+
+@import url("css/components/container.css/container.css");
+@import url("css/components/button.css/button.css");
+@import url("css/components/banner.css/banner.css");
+@import url("css/components/cards.css/cards.css");
+
+body {
+  font-family: 'Lato', sans-serif;
+  font-size: 18px;
+  margin: 0;
+  background-color: #f7f9fb;
+}
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+}
+.section-title {
+  text-align: center;
+  margin: 50px 0;
+  color: #2c3e50;
+}
+.text-center {
+  text-align: center;
+}
